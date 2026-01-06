@@ -23,7 +23,7 @@ It scans `/dev/input/event*` and selects devices that expose:
 
 * `REL_X` and `REL_Y` (relative movement axes)
 
-That’s the classic signature of a mouse or mouse-like device. In your case it correctly found:
+That’s the classic signature of a mouse or mouse-like device. In my case it correctly found:
 
 * **Razer Orochi Mouse** (VID:PID `1532:0014`)
 * Your laptop touchpad’s mouse interface (example: `FTCS1000...`)
